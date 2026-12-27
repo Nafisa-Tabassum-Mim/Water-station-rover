@@ -7,27 +7,20 @@ A line-following rover built on an ESP32. It follows a a specific path and uses 
 
 ### 1. Rover Images
 
-![Rover Image 1](docs/958208992_10555392293523446_4196501619260583039_n.jpg)
+![Poster](docs/poster.jpg)
 
-![Rover Image 2](docs/cb807c8e-746e-4a8d-83c3-4bd2cbb020be.jpg)
+![Rover Image 1](docs/rover.jpg)
 
-### 2. Road Layout
-
-![Road Layout](docs/road_layout.png)
 
 ### 3. Wiring Diagrams
 
 **Full Wiring Diagram**
 
-![Full Wiring Diagram](docs/rover_full_wiring_diagram.png)
-
-**Pictorial Wiring Diagram**
-
 ![Pictorial Wiring Diagram](docs/rover_pictorial_wiring.png)
 
 ## Project Demo Video
 
-[Watch Rover Demo Video](docs/2cda312e-6eaa-4652-b1de-676aeae508bf.mp4)
+[Watch Rover Demo Video](docs/video.mp4)
 
 ## Pin Configuration
 
