@@ -1,0 +1,10 @@
+# Secrets
+secrets.h
+
+# Arduino / editor files
+*.bak
+*.elf
+*.bin
+build/
+.vscode/
+.DS_Store
