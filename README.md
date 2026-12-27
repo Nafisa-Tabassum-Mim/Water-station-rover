@@ -7,29 +7,27 @@ A line-following rover built on an ESP32. It follows a a specific path and uses 
 
 ### 1. Rover Images
 
-\<p align="center">   \<img src="docs/958208992_10555392293523446_4196501619260583039_n.jpg" width="45%" alt="Rover Image 1">   \<img src="docs/cb807c8e-746e-4a8d-83c3-4bd2cbb020be.jpg" width="45%" alt="Rover Image 2"> \</p>
+![Rover Image 1](docs/958208992_10555392293523446_4196501619260583039_n.jpg)
+
+![Rover Image 2](docs/cb807c8e-746e-4a8d-83c3-4bd2cbb020be.jpg)
 
 ### 2. Road Layout
 
-\<p align="center">   \<img src="docs/road_layout.png" width="80%" alt="Rover Road Layout"> \</p>
+![Road Layout](docs/road_layout.png)
 
 ### 3. Wiring Diagrams
 
 **Full Wiring Diagram**
 
-\<p align="center">
-&#x20; \<img src="docs/rover_full_wiring_diagram.png" width="80%" alt="Full Wiring Diagram">
-\</p>
+![Full Wiring Diagram](docs/rover_full_wiring_diagram.png)
 
 **Pictorial Wiring Diagram**
 
-\<p align="center">
-&#x20; \<img src="docs/rover_pictorial_wiring.png" width="80%" alt="Pictorial Wiring Diagram">
-\</p>
+![Pictorial Wiring Diagram](docs/rover_pictorial_wiring.png)
 
 ## Project Demo Video
 
-[Watch / Open Rover Demo Video](docs/2cda312e-6eaa-4652-b1de-676aeae508bf.mp4)
+[Watch Rover Demo Video](docs/2cda312e-6eaa-4652-b1de-676aeae508bf.mp4)
 
 ## Pin Configuration
 
