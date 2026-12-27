@@ -1,6 +1,7 @@
 # Water Station Rover
 
-A line-following rover built on an ESP32. It follows a black strip, stops at a cross line, turns right 60 degrees and uses a sonar to check for a water station. At a station, a servo lowers a water-level sensor into the water. If the water level is increasing, two hand servos move to react, then everything returns to its home position. The rover turns back 60 degrees and continues. If no station is found, it stops permanently.
+A line-following rover built on an ESP32. It follows a a specific path and uses IR and sonar sensor to check for water stations. At a station, a servo lowers a water-level sensor into the water. If the water is leaking then a robotic hand would close the water valve and stop the leakage. If no station is found then rover would return back to it's dock.
+
 
 ## Components
 - ESP32 dev board (HW-394)
@@ -14,10 +15,11 @@ A line-following rover built on an ESP32. It follows a black strip, stops at a c
 ## How it works
 1. Both IR sensors see white: drive forward (the strip runs between the sensors).
 2. One IR sees black: steer back toward the strip.
-3. Both IR see black (cross line): stop, turn right 60 degrees, wait 2 s.
+3. Both IR see black (cross line): stop, turn right.
 4. Sonar measures. Under 20 cm means a station.
-5. Station found: lower the water servo, watch the water level. If it rises, move hand 1 then hand 2, wait for the water to stop, return hand 1, raise the water servo.
-6. Turn left 60 degrees and drive on. No station found: stop permanently.
+5. Station found: lower the water servo, watch the water level. If it leaks, move hands, wait for the water to stop.
+6. Turn left and drive on.
+7. No station found: stop permanently.
 
 ## Folders
 - `firmware/rover_main/` - final rover code
